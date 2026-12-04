@@ -1,0 +1,35 @@
+# MATLAB / Simulink cache & build artifacts
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+*.mat~
+
+# PLECS temp files
+*.plecs~
+
+# TI CCS (Code Composer Studio) build & local IDE metadata
+**/Debug/
+**/Release/
+**/CPU1_RAM/
+**/CPU1_FLASH/
+.metadata/
+*.out
+*.obj
+*.d
+*.pp
+*.map
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
