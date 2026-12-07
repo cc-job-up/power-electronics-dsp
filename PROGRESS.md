@@ -3,10 +3,10 @@
 > 本文件作为本地与 Antigravity Remote Project 的共享进度记录。每次推进完一个小目标，勾选并简记结果后提交到 GitHub，换任何电脑或设备打开都能无缝衔接。
 
 ## 第 0 天：环境与硬件准备
-- [ ] 安装 MATLAB / Simulink（确认含 `Simscape Electrical` 与 `Control System Toolbox`）
-- [ ] 安装 CCS v12.x + C2000Ware + SysConfig + VOFA+
-- [ ] 下单 TI C2000 开发板（`LAUNCHXL-F280049C` 或 `LAUNCHXL-F28379D`）
-- [ ] 下单低压功率板（同步双向 Buck-Boost / 单相全桥逆变教学板）与配件包
+- [x] 安装 MATLAB / Simulink（确认含 `Simscape Electrical` 与 `Control System Toolbox`）
+- [x] 安装 CCS v12.x（待补查是否已含 `C2000Ware`、`SysConfig` 与 `VOFA+`）
+- [x] 下单 TI C2000 开发板（已下单原装 `LAUNCHXL-F280049C` LaunchPad 开发套件）
+- [ ] 下单单板实验小配件包（10 cm 杜邦线 + 400 孔面包板 + 1 kΩ/10 kΩ 电阻 + 104/105 独石电容 + 轻触按键/电位器；功率板后续按需加购）
 - [ ] 确认实验室示波器 + 限流直流稳压电源借用
 
 ## 阶段一（第 1~2 周）：基础发波、采样与单环仿真
@@ -30,3 +30,4 @@
 ## 更新日志
 - **2026-12-04**：初始化仓库结构，导入简历差距分析、6 周学习路线与软硬件清单。
 - **2026-12-06**：创建第 1 周同步双向 Buck-Boost 仿真启动包（`simulink/01_bidirectional_buck_boost/`：主电路参数、伯德图 PI 整定、开关级校验脚本、C 风格双闭环控制器与 R2023a 搭建指南）。
+- **2026-12-07**：已下单 TI 原装 LAUNCHXL-F280049C 套件，确认 MATLAB/Simulink 与 CCS 已就绪；新增 400 V 光储母线版双向 Buck-Boost 整定脚本与板卡到货验板清单（`simulink/week1_bidir_buck_boost/`），启动阶段一。
